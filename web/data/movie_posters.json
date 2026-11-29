@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-22",
+  "generated_at": "2026-11-29T08:11:40+08:00",
   "movie_count": 43,
   "movies": [
     {
@@ -15,10 +15,11 @@
     {
       "title": "劇場版 來自深淵：覺醒的神秘",
       "aliases": [],
-      "poster_url": "https://miabyss.com/part1_images/news/p_015.jpg",
-      "poster_source": "2026-11-20已上映；日本官方既有 last-known-good 主視覺暫予保留（BLOCKED_TW_POSTER：台灣正式院線海報尚未取得經 Chromium 驗證版本；不是新海外 fallback）",
-      "poster_source_url": "https://miabyss.com/news_movie/article009.html",
-      "poster_fallback_url": "https://miabyss.com/part1_images/top/revival/p_004.jpg"
+      "poster_url": "https://www.unicornpopcorn.com.tw/ForVsWeb/upload/film/film_20261111001.jpg",
+      "poster_source": "威秀台灣正式院線海報（印11/20台灣日期；Chromium 2026-11-29 實測823×1183；LOW_RES_PENDING_UPGRADE）",
+      "poster_source_url": "https://www.vscinemas.com.tw/film/detail.aspx?id=9116",
+      "poster_fallback_url": "https://www.ccpa.org.tw/ccpa/images/ckfinder/2/images/%E3%80%8A%E5%8A%87%E5%A0%B4%E7%89%88%20%E4%BE%86%E8%87%AA%E6%B7%B1%E6%B7%B5%EF%BC%9A%E8%A6%BA%E9%86%92%E7%9A%84%E7%A5%9E%E7%A7%98%E3%80%8B.jpg",
+      "poster_fit": "contain"
     },
     {
       "title": "劇場版 鋼之鍊金術師 嘆息之丘的聖星",
@@ -352,10 +353,10 @@
         "劇場版庫洛魔法使 被封印的卡片",
         "Cardcaptor Sakura: The Sealed Card"
       ],
-      "poster_url": "https://uch-movies.tw/upload/movies/S_2026101402432229ne.jpg",
-      "poster_source": "環球中華影城台灣正式劇場版電影海報（601×808；LOW_RES_PENDING_UPGRADE；原 1200×630 媒體橫幅非正式海報）",
-      "poster_source_url": "https://uch-movies.tw/showmovie.aspx?getId=06DAF57F662277A2&getId1=E52DEF631A2A89AA",
-      "poster_fallback_url": null,
+      "poster_url": "https://www.ccpa.org.tw/ccpa/images/ckfinder/2/images/%E3%80%8A%E5%BA%AB%E6%B4%9B%E9%AD%94%E6%B3%95%E4%BD%BF%20%E5%8A%87%E5%A0%B4%E7%89%88%EF%BC%9A%E8%A2%AB%E5%B0%81%E5%8D%B0%E7%9A%84%E5%8D%A1%E7%89%87%E3%80%8B.jpg",
+      "poster_source": "木棉花台灣正式重映海報（印11/27；CCPA會員新聞稿；Chromium 2026-11-29 實測1600×2133）",
+      "poster_source_url": "https://www.ccpa.org.tw/ccpa/data.php?id=829&tpl=",
+      "poster_fallback_url": "https://uch-movies.tw/upload/movies/S_2026101402432229ne.jpg",
       "poster_fit": "contain"
     },
     {
@@ -407,10 +408,10 @@
         "你與花火與約定 電影",
         "You, Fireworks, and Our Promise"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/original/fP2BlnOo7D8VZrKaldgQsji6QEV.jpg",
-      "poster_source": "日本官方 Poster（UPCOMING FALLBACK）",
-      "poster_source_url": "https://kimi-hana-movie.com/index.html",
-      "poster_fallback_url": "https://img.cinematoday.jp/a/T0032152/_size_1200x/_v_1784684990/posters/1.jpg",
+      "poster_url": "https://www.unicornpopcorn.com.tw/ForVsWeb/upload/film/film_20261119009.jpg",
+      "poster_source": "威秀台灣正式院線海報（印12/4台灣日期；Chromium 2026-11-29 實測636×908；LOW_RES_PENDING_UPGRADE）",
+      "poster_source_url": "https://www.vscinemas.com.tw/film/detail.aspx?id=9141",
+      "poster_fallback_url": "https://flicksbank.console360.net/images/5228/default.jpg",
       "poster_fit": "contain"
     },
     {
