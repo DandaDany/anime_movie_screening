@@ -89,6 +89,23 @@ def main() -> int:
                 if not state["complete"] or state["naturalWidth"] <= 0 or state["naturalHeight"] <= 0 or state["missing"]:
                     failures.append({"title": title, **state})
 
+            # 2026-11-29 candidate comparison; no catalog writes until verified.
+            candidate_urls = {
+                "abyss-old": "https://miabyss.com/part1_images/news/p_015.jpg",
+                "abyss-vieshow": "https://www.unicornpopcorn.com.tw/ForVsWeb/upload/film/film_20261111001.jpg",
+                "abyss-muse": "https://www.ccpa.org.tw/ccpa/images/ckfinder/2/images/%E3%80%8A%E5%8A%87%E5%A0%B4%E7%89%88%20%E4%BE%86%E8%87%AA%E6%B7%B1%E6%B7%B5%EF%BC%9A%E8%A6%BA%E9%86%92%E7%9A%84%E7%A5%9E%E7%A7%98%E3%80%8B.jpg",
+                "fireworks-old": "https://image.tmdb.org/t/p/original/fP2BlnOo7D8VZrKaldgQsji6QEV.jpg",
+                "fireworks-vieshow": "https://www.unicornpopcorn.com.tw/ForVsWeb/upload/film/film_20261119009.jpg",
+                "fireworks-garage": "https://flicksbank.console360.net/images/5228/default.jpg",
+                "sakura-old": "https://uch-movies.tw/upload/movies/S_2026101402432229ne.jpg",
+                "sakura-vieshow": "https://www.unicornpopcorn.com.tw/ForVsWeb/upload/film/film_20261117022.jpg",
+                "sakura-muse": "https://www.ccpa.org.tw/ccpa/images/ckfinder/2/images/%E3%80%8A%E5%BA%AB%E6%B4%9B%E9%AD%94%E6%B3%95%E4%BD%BF%20%E5%8A%87%E5%A0%B4%E7%89%88%EF%BC%9A%E8%A2%AB%E5%B0%81%E5%8D%B0%E7%9A%84%E5%8D%A1%E7%89%87%E3%80%8B.jpg",
+                "resonance-vieshow": "https://www.unicornpopcorn.com.tw/ForVsWeb/upload/film/film_20261030001.jpg",
+            }
+            for name, url in candidate_urls.items():
+                state = probe_image(page, url)
+                print("[poster-runtime] CANDIDATE", name, json.dumps(state, ensure_ascii=False), flush=True)
+
             # Newly introduced posters and in-flight replacements must really
             # decode in Chromium, even if the current crawl has no showtimes
             # and a given released film does not appear in the now-showing grid.
