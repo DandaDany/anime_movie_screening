@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "name": "全台動畫電影上映地圖",
   "generated_at": "2026-11-11",
-  "updated_at": "2026-12-01T07:24:30+08:00",
+  "updated_at": "2026-12-01T07:39:06+08:00",
   "movie_title": "名偵探柯南 第30號殺人事件",
   "show_date": "2026-12-01",
   "movies": [
@@ -2909,7 +2909,7 @@
       }
     }
   ],
-  "supplemental_updated_at": "2026-12-01T07:24:01+08:00",
+  "supplemental_updated_at": "2026-12-01T07:38:37+08:00",
   "supplemental_preserved_at": "2026-11-11T10:42:17+08:00",
-  "supplemental_finalized_at": "2026-12-01T07:24:30+08:00"
+  "supplemental_finalized_at": "2026-12-01T07:39:06+08:00"
 }
