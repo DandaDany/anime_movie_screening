@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "for_date": "2026-11-30",
-  "generated_at": "2026-11-30T07:13:19+08:00",
+  "for_date": "2026-12-01",
+  "generated_at": "2026-12-01T07:11:27.265+08:00",
   "records": [
     {
       "location_id": 68,
       "movie_title": "歡迎光臨魔法秘境",
-      "show_date": "2026-11-30",
+      "show_date": "2026-12-01",
       "source_url": "https://www.miranewcinemas.com/Booking/Timetable",
-      "evidence": "美麗新影城官方場次資訊已選台北大直美麗新皇家影城，明列 2026-11-30（一）本片皇家廳中文版與英文版場次。",
+      "evidence": "美麗新影城官方場次資訊已選台北大直美麗新皇家影城，明列 2026-12-01（二）本片皇家廳中文版與英文版場次。",
       "showtimes": [
         {
           "time": "11:20",
@@ -81,9 +81,9 @@
     {
       "location_id": 69,
       "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-      "show_date": "2026-11-30",
+      "show_date": "2026-12-01",
       "source_url": "https://www.miranewcinemas.com/Booking/Timetable",
-      "evidence": "美麗新影城官方場次資訊已選桃園台茂美麗新影城，明列 2026-11-30（一）本片標準廳中文版與日文版場次。",
+      "evidence": "美麗新影城官方場次資訊已選桃園台茂美麗新影城，明列 2026-12-01（二）本片標準廳中文版與日文版場次。",
       "showtimes": [
         {
           "time": "10:25",
@@ -108,9 +108,9 @@
     {
       "location_id": 69,
       "movie_title": "歡迎光臨魔法秘境",
-      "show_date": "2026-11-30",
+      "show_date": "2026-12-01",
       "source_url": "https://www.miranewcinemas.com/Booking/Timetable",
-      "evidence": "美麗新影城官方場次資訊已選桃園台茂美麗新影城，明列 2026-11-30（一）本片標準廳／皇家廳中文版與英文版場次。",
+      "evidence": "美麗新影城官方場次資訊已選桃園台茂美麗新影城，明列 2026-12-01（二）本片標準廳／皇家廳中文版與英文版場次。",
       "showtimes": [
         {
           "time": "11:10",
@@ -195,9 +195,9 @@
     {
       "location_id": 69,
       "movie_title": "劇場版 來自深淵：覺醒的神秘",
-      "show_date": "2026-11-30",
+      "show_date": "2026-12-01",
       "source_url": "https://www.miranewcinemas.com/Booking/Timetable",
-      "evidence": "美麗新影城官方場次資訊已選桃園台茂美麗新影城，明列 2026-11-30（一）本片標準廳場次。",
+      "evidence": "美麗新影城官方場次資訊已選桃園台茂美麗新影城，明列 2026-12-01（二）本片標準廳場次。",
       "showtimes": [
         {
           "time": "12:15",
@@ -210,9 +210,9 @@
     {
       "location_id": 72,
       "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-      "show_date": "2026-11-30",
+      "show_date": "2026-12-01",
       "source_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-      "evidence": "高雄環球影城官方電影時刻表明列今天 2026-11-30（一）本片國語版與日語版場次，並逐場標示 13 廳與時間。",
+      "evidence": "高雄環球影城官方電影時刻表明列今天 2026-12-01（二）本片國語版與日語版場次，並逐場標示 13 廳與時間。",
       "showtimes": [
         {
           "time": "10:30",
@@ -243,9 +243,9 @@
     {
       "location_id": 72,
       "movie_title": "歡迎光臨魔法秘境",
-      "show_date": "2026-11-30",
+      "show_date": "2026-12-01",
       "source_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-      "evidence": "高雄環球影城官方電影時刻表明列今天 2026-11-30（一）本片國語版與英語版場次，並逐場標示影廳與時間。",
+      "evidence": "高雄環球影城官方電影時刻表明列今天 2026-12-01（二）本片國語版與英語版場次，並逐場標示影廳與時間。",
       "showtimes": [
         {
           "time": "10:00",
@@ -324,9 +324,9 @@
     {
       "location_id": 72,
       "movie_title": "劇場版 來自深淵：覺醒的神秘",
-      "show_date": "2026-11-30",
+      "show_date": "2026-12-01",
       "source_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-      "evidence": "高雄環球影城官方電影時刻表明列今天 2026-11-30（一）本片共三場，並逐場標示影廳與時間。",
+      "evidence": "高雄環球影城官方電影時刻表明列今天 2026-12-01（二）本片共三場，並逐場標示影廳與時間。",
       "showtimes": [
         {
           "time": "12:40",
@@ -349,11 +349,26 @@
       ]
     },
     {
+      "location_id": 103,
+      "movie_title": "名偵探柯南 第30號殺人事件",
+      "show_date": "2026-12-01",
+      "source_url": "https://www.cm-movie.com.tw/category/time/",
+      "evidence": "今日全美戲院官方 WordPress 時刻表的本片頁面明列 12/1 16:50、日語；頁尾明確標示全美戲院為台南市中西區永福路二段187號。",
+      "showtimes": [
+        {
+          "time": "16:50",
+          "format": null,
+          "language": "日語",
+          "auditorium": null
+        }
+      ]
+    },
+    {
       "location_id": 104,
       "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-      "show_date": "2026-11-30",
+      "show_date": "2026-12-01",
       "source_url": "https://www.instagram.com/madoucinema/p/DgUa7xrIG5P/",
-      "evidence": "麻豆戲院官方 Instagram 貼文發布 11月30日（一）至12月3日（四）的電影時刻表圖片；圖片明列本片數位日文版與中文版場次，適用日期涵蓋 2026-11-30。",
+      "evidence": "麻豆戲院官方 Instagram 貼文發布 11月30日（一）至12月3日（四）的電影時刻表圖片；圖片明列本片數位日文版與中文版場次，適用日期涵蓋 2026-12-01。",
       "showtimes": [
         {
           "time": "14:20",
@@ -378,9 +393,9 @@
     {
       "location_id": 104,
       "movie_title": "歡迎光臨魔法秘境",
-      "show_date": "2026-11-30",
+      "show_date": "2026-12-01",
       "source_url": "https://www.instagram.com/madoucinema/p/DgUa7xrIG5P/",
-      "evidence": "麻豆戲院官方 Instagram 貼文發布 11月30日（一）至12月3日（四）的電影時刻表圖片；圖片明列本片數位中文版場次，適用日期涵蓋 2026-11-30。",
+      "evidence": "麻豆戲院官方 Instagram 貼文發布 11月30日（一）至12月3日（四）的電影時刻表圖片；圖片明列本片數位中文版場次，適用日期涵蓋 2026-12-01。",
       "showtimes": [
         {
           "time": "17:50",
@@ -393,9 +408,9 @@
     {
       "location_id": 104,
       "movie_title": "劇場版 來自深淵：覺醒的神秘",
-      "show_date": "2026-11-30",
+      "show_date": "2026-12-01",
       "source_url": "https://www.instagram.com/madoucinema/p/DgUa7xrIG5P/",
-      "evidence": "麻豆戲院官方 Instagram 貼文發布 11月30日（一）至12月3日（四）的電影時刻表圖片；圖片明列本片數位日文版場次，適用日期涵蓋 2026-11-30。",
+      "evidence": "麻豆戲院官方 Instagram 貼文發布 11月30日（一）至12月3日（四）的電影時刻表圖片；圖片明列本片數位日文版場次，適用日期涵蓋 2026-12-01。",
       "showtimes": [
         {
           "time": "12:50",
@@ -408,9 +423,9 @@
     {
       "location_id": 104,
       "movie_title": "名偵探柯南 第30號殺人事件",
-      "show_date": "2026-11-30",
+      "show_date": "2026-12-01",
       "source_url": "https://www.instagram.com/madoucinema/p/DgUa7xrIG5P/",
-      "evidence": "麻豆戲院官方 Instagram 貼文發布 11月30日（一）至12月3日（四）的電影時刻表圖片；圖片明列本片數位日文版場次，適用日期涵蓋 2026-11-30。",
+      "evidence": "麻豆戲院官方 Instagram 貼文發布 11月30日（一）至12月3日（四）的電影時刻表圖片；圖片明列本片數位日文版場次，適用日期涵蓋 2026-12-01。",
       "showtimes": [
         {
           "time": "16:05",
