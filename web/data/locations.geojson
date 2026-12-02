@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "name": "全台動畫電影上映地圖",
   "generated_at": "2026-11-11",
-  "updated_at": "2026-12-02T07:16:28+08:00",
+  "updated_at": "2026-12-02T09:41:33+08:00",
   "movie_title": "名偵探柯南 第30號殺人事件",
   "show_date": "2026-12-02",
   "movies": [
@@ -20,7 +20,7 @@
       "available_dates": [
         "2026-12-02"
       ],
-      "feature_count": 3
+      "feature_count": 4
     },
     {
       "title": "歡迎光臨魔法秘境",
@@ -38,7 +38,7 @@
         "2026-12-02",
         "2026-12-03"
       ],
-      "feature_count": 3
+      "feature_count": 4
     }
   ],
   "movie_features": {
@@ -166,6 +166,58 @@
             }
           ],
           "start_times": "12:15",
+          "supplemental_web_source": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.55751470000001,
+            25.083348479857356
+          ]
+        },
+        "properties": {
+          "location_id": 79,
+          "chain_name": "美麗華影城",
+          "location_name": "美麗華影城",
+          "map_name": "美麗華影城 美麗華影城",
+          "address": "臺北市中山區金泰里敬業三路22號6樓",
+          "city": "臺北市",
+          "location_url": "https://www.miramarcinemas.tw/Booking/TicketType?id=c1e9e364-9018-4a27-a819-13184e637282&session=430094",
+          "official_url": "https://www.miramarcinemas.tw/",
+          "crawl_url": "https://www.miramarcinemas.tw/timetable",
+          "movie_title": "劇場版 來自深淵：覺醒的神秘",
+          "show_date": "2026-12-02",
+          "showtime_count": 3,
+          "showtimes": [
+            {
+              "time": "10:00",
+              "format": null,
+              "language": "日文",
+              "auditorium": null,
+              "booking_url": "https://www.miramarcinemas.tw/timetable",
+              "label": "10:00"
+            },
+            {
+              "time": "17:20",
+              "format": null,
+              "language": "日文",
+              "auditorium": null,
+              "booking_url": "https://www.miramarcinemas.tw/timetable",
+              "label": "17:20"
+            },
+            {
+              "time": "19:00",
+              "format": null,
+              "language": "日文",
+              "auditorium": null,
+              "booking_url": "https://www.miramarcinemas.tw/timetable",
+              "label": "19:00"
+            }
+          ],
+          "start_times": "10:00, 17:20, 19:00",
           "supplemental_web_source": true
         }
       },
@@ -858,6 +910,66 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
+            121.55751470000001,
+            25.083348479857356
+          ]
+        },
+        "properties": {
+          "location_id": 79,
+          "chain_name": "美麗華影城",
+          "location_name": "美麗華影城",
+          "map_name": "美麗華影城 美麗華影城",
+          "address": "臺北市中山區金泰里敬業三路22號6樓",
+          "city": "臺北市",
+          "location_url": "https://www.miramarcinemas.tw/Booking/TicketType?id=c1e9e364-9018-4a27-a819-13184e637282&session=430094",
+          "official_url": "https://www.miramarcinemas.tw/",
+          "crawl_url": "https://www.miramarcinemas.tw/timetable",
+          "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
+          "show_date": "2026-12-02",
+          "showtime_count": 4,
+          "showtimes": [
+            {
+              "time": "11:20",
+              "format": null,
+              "language": "日文",
+              "auditorium": null,
+              "booking_url": "https://www.miramarcinemas.tw/timetable",
+              "label": "11:20"
+            },
+            {
+              "time": "13:20",
+              "format": null,
+              "language": "中文",
+              "auditorium": null,
+              "booking_url": "https://www.miramarcinemas.tw/timetable",
+              "label": "13:20"
+            },
+            {
+              "time": "15:20",
+              "format": null,
+              "language": "日文",
+              "auditorium": null,
+              "booking_url": "https://www.miramarcinemas.tw/timetable",
+              "label": "15:20"
+            },
+            {
+              "time": "19:00",
+              "format": null,
+              "language": "日文",
+              "auditorium": null,
+              "booking_url": "https://www.miramarcinemas.tw/timetable",
+              "label": "19:00"
+            }
+          ],
+          "start_times": "11:20, 13:20, 15:20, 19:00",
+          "supplemental_web_source": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
             120.3253452,
             22.6319673
           ]
@@ -1095,6 +1207,58 @@
               }
             ],
             "start_times": "12:15",
+            "supplemental_web_source": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              121.55751470000001,
+              25.083348479857356
+            ]
+          },
+          "properties": {
+            "location_id": 79,
+            "chain_name": "美麗華影城",
+            "location_name": "美麗華影城",
+            "map_name": "美麗華影城 美麗華影城",
+            "address": "臺北市中山區金泰里敬業三路22號6樓",
+            "city": "臺北市",
+            "location_url": "https://www.miramarcinemas.tw/Booking/TicketType?id=c1e9e364-9018-4a27-a819-13184e637282&session=430094",
+            "official_url": "https://www.miramarcinemas.tw/",
+            "crawl_url": "https://www.miramarcinemas.tw/timetable",
+            "movie_title": "劇場版 來自深淵：覺醒的神秘",
+            "show_date": "2026-12-02",
+            "showtime_count": 3,
+            "showtimes": [
+              {
+                "time": "10:00",
+                "format": null,
+                "language": "日文",
+                "auditorium": null,
+                "booking_url": "https://www.miramarcinemas.tw/timetable",
+                "label": "10:00"
+              },
+              {
+                "time": "17:20",
+                "format": null,
+                "language": "日文",
+                "auditorium": null,
+                "booking_url": "https://www.miramarcinemas.tw/timetable",
+                "label": "17:20"
+              },
+              {
+                "time": "19:00",
+                "format": null,
+                "language": "日文",
+                "auditorium": null,
+                "booking_url": "https://www.miramarcinemas.tw/timetable",
+                "label": "19:00"
+              }
+            ],
+            "start_times": "10:00, 17:20, 19:00",
             "supplemental_web_source": true
           }
         },
@@ -2173,6 +2337,66 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              121.55751470000001,
+              25.083348479857356
+            ]
+          },
+          "properties": {
+            "location_id": 79,
+            "chain_name": "美麗華影城",
+            "location_name": "美麗華影城",
+            "map_name": "美麗華影城 美麗華影城",
+            "address": "臺北市中山區金泰里敬業三路22號6樓",
+            "city": "臺北市",
+            "location_url": "https://www.miramarcinemas.tw/Booking/TicketType?id=c1e9e364-9018-4a27-a819-13184e637282&session=430094",
+            "official_url": "https://www.miramarcinemas.tw/",
+            "crawl_url": "https://www.miramarcinemas.tw/timetable",
+            "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
+            "show_date": "2026-12-02",
+            "showtime_count": 4,
+            "showtimes": [
+              {
+                "time": "11:20",
+                "format": null,
+                "language": "日文",
+                "auditorium": null,
+                "booking_url": "https://www.miramarcinemas.tw/timetable",
+                "label": "11:20"
+              },
+              {
+                "time": "13:20",
+                "format": null,
+                "language": "中文",
+                "auditorium": null,
+                "booking_url": "https://www.miramarcinemas.tw/timetable",
+                "label": "13:20"
+              },
+              {
+                "time": "15:20",
+                "format": null,
+                "language": "日文",
+                "auditorium": null,
+                "booking_url": "https://www.miramarcinemas.tw/timetable",
+                "label": "15:20"
+              },
+              {
+                "time": "19:00",
+                "format": null,
+                "language": "日文",
+                "auditorium": null,
+                "booking_url": "https://www.miramarcinemas.tw/timetable",
+                "label": "19:00"
+              }
+            ],
+            "start_times": "11:20, 13:20, 15:20, 19:00",
+            "supplemental_web_source": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               120.3253452,
               22.6319673
             ]
@@ -2432,7 +2656,7 @@
       }
     }
   ],
-  "supplemental_updated_at": "2026-12-02T07:15:58+08:00",
+  "supplemental_updated_at": "2026-12-02T09:41:04+08:00",
   "supplemental_preserved_at": "2026-11-11T10:42:17+08:00",
-  "supplemental_finalized_at": "2026-12-02T07:16:28+08:00"
+  "supplemental_finalized_at": "2026-12-02T09:41:33+08:00"
 }
