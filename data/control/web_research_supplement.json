@@ -1,227 +1,179 @@
 {
   "schema_version": 1,
-  "for_date": "2026-12-03",
-  "generated_at": "2026-12-03T07:07:08+08:00",
+  "for_date": "2026-12-04",
+  "generated_at": "2026-12-04T07:03:13+08:00",
   "records": [
     {
-      "location_id": 72,
-      "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-      "show_date": "2026-12-03",
-      "source_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-      "evidence": "高雄環球影城官方電影時刻表明列今天 2026-12-03（四）本片國語版與日語版場次，並逐場標示 13 廳與時間。",
+      "location_id": 69,
+      "movie_title": "你與花火與約定",
+      "show_date": "2026-12-04",
+      "source_url": "https://www.miranewcinemas.com/Booking/Timetable",
+      "evidence": "美麗新影城官方場次頁選擇桃園台茂美麗新影城；頁面列出 12/04（五）、本片與標準廳場次時間。",
       "showtimes": [
         {
-          "time": "10:30",
+          "time": "11:50",
           "format": null,
-          "language": "日語",
-          "auditorium": "13廳"
+          "language": null,
+          "auditorium": "標準廳"
         },
         {
-          "time": "12:20",
+          "time": "21:45",
+          "format": null,
+          "language": null,
+          "auditorium": "標準廳"
+        }
+      ]
+    },
+    {
+      "location_id": 69,
+      "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
+      "show_date": "2026-12-04",
+      "source_url": "https://www.miranewcinemas.com/Booking/Timetable",
+      "evidence": "美麗新影城官方場次頁選擇桃園台茂美麗新影城；頁面列出 12/04（五）、本片日文版與標準廳場次時間。",
+      "showtimes": [
+        {
+          "time": "10:15",
+          "format": null,
+          "language": "日文",
+          "auditorium": "標準廳"
+        }
+      ]
+    },
+    {
+      "location_id": 72,
+      "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
+      "show_date": "2026-12-04",
+      "source_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
+      "evidence": "高雄環球影城官方電影時刻表明示「今天 12/4（週五）」；本片項目列出日語版與國語版場次、廳別及時間。",
+      "showtimes": [
+        {
+          "time": "13:00",
+          "format": null,
+          "language": "日語",
+          "auditorium": "6廳"
+        },
+        {
+          "time": "16:30",
           "format": null,
           "language": "國語",
-          "auditorium": "13廳"
-        },
-        {
-          "time": "14:10",
-          "format": null,
-          "language": "日語",
-          "auditorium": "13廳"
-        },
-        {
-          "time": "16:10",
-          "format": null,
-          "language": "日語",
-          "auditorium": "13廳"
-        }
-      ]
-    },
-    {
-      "location_id": 72,
-      "movie_title": "劇場版 來自深淵：覺醒的神秘",
-      "show_date": "2026-12-03",
-      "source_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-      "evidence": "高雄環球影城官方電影時刻表明列今天 2026-12-03（四）本片共三場，並逐場標示影廳與時間。",
-      "showtimes": [
-        {
-          "time": "12:40",
-          "format": null,
-          "language": null,
-          "auditorium": "15廳"
-        },
-        {
-          "time": "15:20",
-          "format": null,
-          "language": null,
           "auditorium": "12廳"
-        },
+        }
+      ]
+    },
+    {
+      "location_id": 72,
+      "movie_title": "劇場版 來自深淵：覺醒的神秘",
+      "show_date": "2026-12-04",
+      "source_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
+      "evidence": "高雄環球影城官方電影時刻表明示「今天 12/4（週五）」；本片項目列出場次、廳別及時間。",
+      "showtimes": [
         {
-          "time": "17:15",
+          "time": "12:05",
           "format": null,
           "language": null,
-          "auditorium": "8廳"
+          "auditorium": "2廳"
+        },
+        {
+          "time": "17:00",
+          "format": null,
+          "language": null,
+          "auditorium": "2廳"
         }
       ]
     },
     {
       "location_id": 72,
       "movie_title": "名偵探柯南 第30號殺人事件",
-      "show_date": "2026-12-03",
+      "show_date": "2026-12-04",
       "source_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-      "evidence": "高雄環球影城官方電影時刻表明列今天 2026-12-03（四）本片共三場，並逐場標示 11 廳與時間。",
+      "evidence": "高雄環球影城官方電影時刻表明示「今天 12/4（週五）」；本片項目列出場次、廳別及時間。",
       "showtimes": [
         {
-          "time": "10:20",
+          "time": "12:15",
           "format": null,
           "language": null,
-          "auditorium": "11廳"
+          "auditorium": "5廳"
         },
-        {
-          "time": "14:25",
-          "format": null,
-          "language": null,
-          "auditorium": "11廳"
-        },
-        {
-          "time": "16:20",
-          "format": null,
-          "language": null,
-          "auditorium": "11廳"
-        }
-      ]
-    },
-    {
-      "location_id": 79,
-      "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-      "show_date": "2026-12-03",
-      "source_url": "https://www.miramarcinemas.tw/timetable",
-      "evidence": "美麗華影城官方一般場次表明列 2026-12-03（四）本片中文與日文場次。",
-      "showtimes": [
-        {
-          "time": "13:40",
-          "format": null,
-          "language": "中文",
-          "auditorium": null
-        },
-        {
-          "time": "17:20",
-          "format": null,
-          "language": "日文",
-          "auditorium": null
-        },
-        {
-          "time": "19:20",
-          "format": null,
-          "language": "日文",
-          "auditorium": null
-        },
-        {
-          "time": "22:00",
-          "format": null,
-          "language": "日文",
-          "auditorium": null
-        }
-      ]
-    },
-    {
-      "location_id": 79,
-      "movie_title": "劇場版 來自深淵：覺醒的神秘",
-      "show_date": "2026-12-03",
-      "source_url": "https://www.miramarcinemas.tw/timetable",
-      "evidence": "美麗華影城官方一般場次表明列 2026-12-03（四）本片日文場次。",
-      "showtimes": [
-        {
-          "time": "10:20",
-          "format": null,
-          "language": "日文",
-          "auditorium": null
-        },
-        {
-          "time": "12:10",
-          "format": null,
-          "language": "日文",
-          "auditorium": null
-        },
-        {
-          "time": "15:40",
-          "format": null,
-          "language": "日文",
-          "auditorium": null
-        },
-        {
-          "time": "19:40",
-          "format": null,
-          "language": "日文",
-          "auditorium": null
-        }
-      ]
-    },
-    {
-      "location_id": 79,
-      "movie_title": "名偵探柯南 第30號殺人事件",
-      "show_date": "2026-12-03",
-      "source_url": "https://www.miramarcinemas.tw/timetable",
-      "evidence": "美麗華影城官方一般場次表明列 2026-12-03（四）本片日文場次。",
-      "showtimes": [
-        {
-          "time": "17:40",
-          "format": null,
-          "language": "日文",
-          "auditorium": null
-        }
-      ]
-    },
-    {
-      "location_id": 104,
-      "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-      "show_date": "2026-12-03",
-      "source_url": "https://www.instagram.com/madoucinema/p/DgUa7xrIG5P/",
-      "evidence": "麻豆戲院官方 Instagram 置頂時刻表圖片明列 11月30日至12月3日，本片數位日文版與中文版場次；適用日期涵蓋 2026-12-03。",
-      "showtimes": [
-        {
-          "time": "14:20",
-          "format": "數位",
-          "language": "日文",
-          "auditorium": null
-        },
-        {
-          "time": "17:30",
-          "format": "數位",
-          "language": "中文",
-          "auditorium": null
-        },
-        {
-          "time": "19:50",
-          "format": "數位",
-          "language": "日文",
-          "auditorium": null
-        }
-      ]
-    },
-    {
-      "location_id": 104,
-      "movie_title": "劇場版 來自深淵：覺醒的神秘",
-      "show_date": "2026-12-03",
-      "source_url": "https://www.instagram.com/madoucinema/p/DgUa7xrIG5P/",
-      "evidence": "麻豆戲院官方 Instagram 置頂時刻表圖片明列 11月30日至12月3日，本片數位日文版場次；適用日期涵蓋 2026-12-03。",
-      "showtimes": [
-        {
-          "time": "12:50",
-          "format": "數位",
-          "language": "日文",
-          "auditorium": null
-        }
-      ]
-    },
-    {
-      "location_id": 104,
-      "movie_title": "名偵探柯南 第30號殺人事件",
-      "show_date": "2026-12-03",
-      "source_url": "https://www.instagram.com/madoucinema/p/DgUa7xrIG5P/",
-      "evidence": "麻豆戲院官方 Instagram 置頂時刻表圖片明列 11月30日至12月3日，本片數位日文版場次；適用日期涵蓋 2026-12-03。",
-      "showtimes": [
         {
           "time": "16:05",
+          "format": null,
+          "language": null,
+          "auditorium": "5廳"
+        },
+        {
+          "time": "18:00",
+          "format": null,
+          "language": null,
+          "auditorium": "5廳"
+        }
+      ]
+    },
+    {
+      "location_id": 104,
+      "movie_title": "你與花火與約定",
+      "show_date": "2026-12-04",
+      "source_url": "https://www.instagram.com/p/DgevFNvg7mW/",
+      "evidence": "麻豆戲院官方 Instagram 置頂時刻表貼文 caption 明示「麻豆戲院12月4日(五)一天的電影時刻表」；排程圖片列出本片數位日文版場次與時間。",
+      "showtimes": [
+        {
+          "time": "13:30",
+          "format": "數位",
+          "language": "日文",
+          "auditorium": null
+        },
+        {
+          "time": "20:15",
+          "format": "數位",
+          "language": "日文",
+          "auditorium": null
+        }
+      ]
+    },
+    {
+      "location_id": 104,
+      "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
+      "show_date": "2026-12-04",
+      "source_url": "https://www.instagram.com/p/DgevFNvg7mW/",
+      "evidence": "麻豆戲院官方 Instagram 置頂時刻表貼文 caption 明示「麻豆戲院12月4日(五)一天的電影時刻表」；排程圖片列出本片數位日文版與中文版場次及時間。",
+      "showtimes": [
+        {
+          "time": "13:00",
+          "format": "數位",
+          "language": "日文",
+          "auditorium": null
+        },
+        {
+          "time": "17:40",
+          "format": "數位",
+          "language": "中文",
+          "auditorium": null
+        }
+      ]
+    },
+    {
+      "location_id": 104,
+      "movie_title": "劇場版 來自深淵：覺醒的神秘",
+      "show_date": "2026-12-04",
+      "source_url": "https://www.instagram.com/p/DgevFNvg7mW/",
+      "evidence": "麻豆戲院官方 Instagram 置頂時刻表貼文 caption 明示「麻豆戲院12月4日(五)一天的電影時刻表」；排程圖片列出本片數位日文版場次與時間。",
+      "showtimes": [
+        {
+          "time": "18:45",
+          "format": "數位",
+          "language": "日文",
+          "auditorium": null
+        }
+      ]
+    },
+    {
+      "location_id": 104,
+      "movie_title": "名偵探柯南 第30號殺人事件",
+      "show_date": "2026-12-04",
+      "source_url": "https://www.instagram.com/p/DgevFNvg7mW/",
+      "evidence": "麻豆戲院官方 Instagram 置頂時刻表貼文 caption 明示「麻豆戲院12月4日(五)一天的電影時刻表」；排程圖片列出本片數位日文版場次與時間。",
+      "showtimes": [
+        {
+          "time": "17:00",
           "format": "數位",
           "language": "日文",
           "auditorium": null
