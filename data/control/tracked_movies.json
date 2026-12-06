@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T08:11:40+08:00",
-  "version": 2026112901,
+  "generated_at": "2026-12-06T08:53:35+08:00",
+  "version": 2026120601,
   "lookahead_days": 7,
   "movies": [
     {
@@ -468,6 +468,21 @@
       "updated_at": "2026-10-25T08:46:17+08:00"
     },
     {
+      "id": 47,
+      "title": "你與花火與約定",
+      "aliases": [
+        "君と花火と約束と",
+        "你與花火與約定 電影",
+        "You, Fireworks, and Our Promise"
+      ],
+      "target_date": "2026-12-04",
+      "is_active": true,
+      "sort_order": 0,
+      "notes": "日本シンエイ動画企劃，SynergySP／アンサー・スタジオ動畫製作：https://shin-ei-animation.jp/works/kimi-hana/ 。台灣車庫娛樂於2026-10-29正式公告2026-12-04：https://www.garageplay.tw/news/5968 。2026-11-29：威秀台灣正式海報636×908，印台灣12/4，取代印日本7/17的UPCOMING FALLBACK，LOW_RES_PENDING_UPGRADE。",
+      "created_at": "2026-11-01T08:30:53+08:00",
+      "updated_at": "2026-11-29T08:11:40+08:00"
+    },
+    {
       "id": 45,
       "title": "樂園追放（10週年紀念4K修復版）",
       "aliases": [
@@ -499,21 +514,6 @@
       "notes": "日本東映動畫／Nitroplus 劇場新作。台灣羚邦正式發行，威秀官方台灣2026-11-20：https://www.vscinemas.com.tw/film/detail.aspx?id=9089；台灣片頁 https://moviego.funorange.com.tw/movie/2062 。MovieGo發行圖707×1000待升級；注意日本上映2026-11-13不同於台灣。",
       "created_at": "2026-11-01T08:30:53+08:00",
       "updated_at": "2026-11-01T08:30:53+08:00"
-    },
-    {
-      "id": 47,
-      "title": "你與花火與約定",
-      "aliases": [
-        "君と花火と約束と",
-        "你與花火與約定 電影",
-        "You, Fireworks, and Our Promise"
-      ],
-      "target_date": "2026-12-04",
-      "is_active": true,
-      "sort_order": 0,
-      "notes": "日本シンエイ動画企劃，SynergySP／アンサー・スタジオ動畫製作：https://shin-ei-animation.jp/works/kimi-hana/ 。台灣車庫娛樂於2026-10-29正式公告2026-12-04：https://www.garageplay.tw/news/5968 。2026-11-29：威秀台灣正式海報636×908，印台灣12/4，取代印日本7/17的UPCOMING FALLBACK，LOW_RES_PENDING_UPGRADE。",
-      "created_at": "2026-11-01T08:30:53+08:00",
-      "updated_at": "2026-11-29T08:11:40+08:00"
     },
     {
       "id": 48,
@@ -580,6 +580,21 @@
       "notes": "2026-11-27台灣院線限定重映，威秀正式電影頁 https://www.vscinemas.com.tw/film/detail.aspx?id=7142 與美麗華 Coming Soon 交叉確認；日本原動畫製作 Production I.G：https://haikyu.jp/movie/mv2024/ 。2026台灣宣傳海報明確印 11.27，由台灣羚邦發行宣傳轉載鏡像取得（https://www.ptt.cc/bbs/movie/M.1795067258.A.CBE.html ，897×1280）；舊 2024台灣海報印4/12，不可使用。",
       "created_at": "2026-11-22T08:42:51.188+08:00",
       "updated_at": "2026-11-22T08:42:51.188+08:00"
+    },
+    {
+      "id": 52,
+      "title": "魔法使之夜",
+      "aliases": [
+        "劇場版 魔法使之夜",
+        "魔法使いの夜",
+        "Witch on the Holy Night"
+      ],
+      "target_date": "2027-02-12",
+      "is_active": true,
+      "sort_order": 0,
+      "notes": "日本官方 https://mahoyo-movie.com/ 確認動畫製作 ufotable；木棉花正式院線電影專區 https://www.e-muse.com/zh/animation/%E3%80%8A%E9%AD%94%E6%B3%95%E4%BD%BF%E4%B9%8B%E5%A4%9C%E3%80%8B/；台灣官方預告 https://www.youtube.com/watch?v=-qKZnZmAEw0 標題及內文為2027/02/12台灣上映（4Gamers 嵌入及 StarSea 轉錄交叉確認）。4Gamers 2026-11-20 刊載木棉花台灣繁中正式前導海報，印2027 Coming soon、無錯誤海外日期；高解析度台灣原圖待取得。",
+      "created_at": "2026-12-06T08:53:35+08:00",
+      "updated_at": "2026-12-06T08:53:35+08:00"
     }
   ]
 }
