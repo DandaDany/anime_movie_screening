@@ -2,32 +2,31 @@
   "type": "FeatureCollection",
   "name": "全台動畫電影上映地圖",
   "generated_at": "2026-11-11",
-  "updated_at": "2026-12-06T07:25:41+08:00",
+  "updated_at": "2026-12-07T07:18:28+08:00",
   "movie_title": "名偵探柯南 第30號殺人事件",
-  "show_date": "2026-12-06",
+  "show_date": "2026-12-07",
   "movies": [
     {
       "title": "名偵探柯南 第30號殺人事件",
-      "show_date": "2026-12-06",
+      "show_date": "2026-12-07",
       "available_dates": [
         "2026-12-08",
-        "2026-12-06"
+        "2026-12-07"
       ],
       "feature_count": 2
     },
     {
       "title": "劇場版 來自深淵：覺醒的神秘",
-      "show_date": "2026-12-06",
+      "show_date": "2026-12-07",
       "available_dates": [
-        "2026-12-06"
+        "2026-12-07"
       ],
       "feature_count": 2
     },
     {
       "title": "庫洛魔法使 劇場版：被封印的卡片",
-      "show_date": "2026-12-06",
+      "show_date": "2026-12-07",
       "available_dates": [
-        "2026-12-06",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
@@ -37,9 +36,8 @@
     },
     {
       "title": "你與花火與約定",
-      "show_date": "2026-12-06",
+      "show_date": "2026-12-07",
       "available_dates": [
-        "2026-12-06",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
@@ -70,7 +68,7 @@
           "official_url": "https://www.u-movie.com.tw/",
           "crawl_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
           "movie_title": "名偵探柯南 第30號殺人事件",
-          "show_date": "2026-12-06",
+          "show_date": "2026-12-07",
           "showtime_count": 3,
           "showtimes": [
             {
@@ -82,12 +80,12 @@
               "label": "12:15"
             },
             {
-              "time": "16:05",
+              "time": "16:15",
               "format": null,
               "language": null,
               "auditorium": "5廳",
               "booking_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-              "label": "16:05"
+              "label": "16:15"
             },
             {
               "time": "18:00",
@@ -98,7 +96,7 @@
               "label": "18:00"
             }
           ],
-          "start_times": "12:15, 16:05, 18:00",
+          "start_times": "12:15, 16:15, 18:00",
           "supplemental_web_source": true
         }
       },
@@ -120,21 +118,21 @@
           "city": "臺南市",
           "location_url": "https://www.facebook.com/profile.php?id=61564946135169",
           "official_url": "https://www.facebook.com/profile.php?id=61564946135169",
-          "crawl_url": "https://www.instagram.com/p/DghaCOCGL22/",
+          "crawl_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
           "movie_title": "名偵探柯南 第30號殺人事件",
-          "show_date": "2026-12-06",
+          "show_date": "2026-12-07",
           "showtime_count": 1,
           "showtimes": [
             {
-              "time": "10:20",
-              "format": "名偵探柯南 第30號殺人事件",
-              "language": null,
+              "time": "12:25",
+              "format": "數位",
+              "language": "日文",
               "auditorium": null,
-              "booking_url": "https://www.atmovies.com.tw/showtime/t06625/a06/20261206/",
-              "label": "10:20 名偵探柯南 第30號殺人事件"
+              "booking_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
+              "label": "12:25 數位"
             }
           ],
-          "start_times": "10:20",
+          "start_times": "12:25",
           "supplemental_web_source": true
         }
       }
@@ -160,7 +158,7 @@
           "official_url": "https://www.u-movie.com.tw/",
           "crawl_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
           "movie_title": "劇場版 來自深淵：覺醒的神秘",
-          "show_date": "2026-12-06",
+          "show_date": "2026-12-07",
           "showtime_count": 2,
           "showtimes": [
             {
@@ -202,21 +200,21 @@
           "city": "臺南市",
           "location_url": "https://www.facebook.com/profile.php?id=61564946135169",
           "official_url": "https://www.facebook.com/profile.php?id=61564946135169",
-          "crawl_url": "https://www.instagram.com/p/DghaCOCGL22/",
+          "crawl_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
           "movie_title": "劇場版 來自深淵：覺醒的神秘",
-          "show_date": "2026-12-06",
+          "show_date": "2026-12-07",
           "showtime_count": 1,
           "showtimes": [
             {
-              "time": "18:25",
+              "time": "16:25",
               "format": "數位",
               "language": "日文",
               "auditorium": null,
-              "booking_url": "https://www.instagram.com/p/DghaCOCGL22/",
-              "label": "18:25 數位"
+              "booking_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
+              "label": "16:25 數位"
             }
           ],
-          "start_times": "18:25",
+          "start_times": "16:25",
           "supplemental_web_source": true
         }
       }
@@ -240,9 +238,9 @@
           "city": "彰化縣",
           "location_url": "https://www.facebook.com/YuanlinCinema",
           "official_url": "https://www.facebook.com/YuanlinCinema",
-          "crawl_url": "https://www.facebook.com/YuanlinCinema/posts/pfbid021yuZGrzGfmfc7s1VF4nRpnW9ctqfqJDCsoVyMkp3fD7Xg9pVAmfkQPEyk72SY89Tl",
+          "crawl_url": "https://www.facebook.com/YuanlinCinema/posts/pfbid035qMGTXv6XDEbsm4LR6QCeHh3koVpsqPWcFBjtnSYNJvVDQ6DW87VpRLMuPPqYcDpl",
           "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-          "show_date": "2026-12-06",
+          "show_date": "2026-12-07",
           "showtime_count": 2,
           "showtimes": [
             {
@@ -250,7 +248,7 @@
               "format": null,
               "language": "中文",
               "auditorium": "B廳",
-              "booking_url": "https://www.facebook.com/YuanlinCinema/posts/pfbid021yuZGrzGfmfc7s1VF4nRpnW9ctqfqJDCsoVyMkp3fD7Xg9pVAmfkQPEyk72SY89Tl",
+              "booking_url": "https://www.facebook.com/YuanlinCinema/posts/pfbid035qMGTXv6XDEbsm4LR6QCeHh3koVpsqPWcFBjtnSYNJvVDQ6DW87VpRLMuPPqYcDpl",
               "label": "10:30"
             },
             {
@@ -258,7 +256,7 @@
               "format": null,
               "language": "日文",
               "auditorium": "B廳",
-              "booking_url": "https://www.facebook.com/YuanlinCinema/posts/pfbid021yuZGrzGfmfc7s1VF4nRpnW9ctqfqJDCsoVyMkp3fD7Xg9pVAmfkQPEyk72SY89Tl",
+              "booking_url": "https://www.facebook.com/YuanlinCinema/posts/pfbid035qMGTXv6XDEbsm4LR6QCeHh3koVpsqPWcFBjtnSYNJvVDQ6DW87VpRLMuPPqYcDpl",
               "label": "16:50"
             }
           ],
@@ -284,9 +282,9 @@
           "city": "嘉義市",
           "location_url": "https://www.3d-movies.tw/",
           "official_url": "https://www.3d-movies.tw/",
-          "crawl_url": "https://www.atmovies.com.tw/showtime/t05502/a05/20261206/",
+          "crawl_url": "https://www.atmovies.com.tw/showtime/t05502/a05/20261207/",
           "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-          "show_date": "2026-12-06",
+          "show_date": "2026-12-07",
           "showtime_count": 2,
           "showtimes": [
             {
@@ -294,7 +292,7 @@
               "format": "庫洛魔法使 劇場版：被封印的卡片",
               "language": null,
               "auditorium": null,
-              "booking_url": "https://www.atmovies.com.tw/showtime/t05502/a05/20261206/",
+              "booking_url": "https://www.atmovies.com.tw/showtime/t05502/a05/20261207/",
               "label": "14:20 庫洛魔法使 劇場版：被封印的卡片"
             },
             {
@@ -302,7 +300,7 @@
               "format": "庫洛魔法使 劇場版：被封印的卡片",
               "language": null,
               "auditorium": null,
-              "booking_url": "https://www.atmovies.com.tw/showtime/t05502/a05/20261206/",
+              "booking_url": "https://www.atmovies.com.tw/showtime/t05502/a05/20261207/",
               "label": "19:50 庫洛魔法使 劇場版：被封印的卡片"
             }
           ],
@@ -330,19 +328,19 @@
           "official_url": "https://www.miranewcinemas.com/",
           "crawl_url": "https://www.miranewcinemas.com/Booking/Timetable",
           "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-          "show_date": "2026-12-06",
+          "show_date": "2026-12-07",
           "showtime_count": 1,
           "showtimes": [
             {
-              "time": "10:10",
+              "time": "10:15",
               "format": "庫洛魔法使 劇場版：被封印的卡片",
               "language": null,
               "auditorium": null,
-              "booking_url": "https://www.atmovies.com.tw/showtime/t03301/a03/20261206/",
-              "label": "10:10 庫洛魔法使 劇場版：被封印的卡片"
+              "booking_url": "https://www.atmovies.com.tw/showtime/t03301/a03/20261207/",
+              "label": "10:15 庫洛魔法使 劇場版：被封印的卡片"
             }
           ],
-          "start_times": "10:10",
+          "start_times": "10:15",
           "supplemental_web_source": true
         }
       },
@@ -366,27 +364,27 @@
           "official_url": "https://www.u-movie.com.tw/",
           "crawl_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
           "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-          "show_date": "2026-12-06",
+          "show_date": "2026-12-07",
           "showtime_count": 2,
           "showtimes": [
             {
-              "time": "13:00",
+              "time": "12:40",
               "format": null,
               "language": "日語",
               "auditorium": "6廳",
               "booking_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-              "label": "13:00"
+              "label": "12:40"
             },
             {
-              "time": "16:30",
+              "time": "16:35",
               "format": null,
               "language": "國語",
-              "auditorium": "12廳",
+              "auditorium": "13廳",
               "booking_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-              "label": "16:30"
+              "label": "16:35"
             }
           ],
-          "start_times": "13:00, 16:30",
+          "start_times": "12:40, 16:35",
           "supplemental_web_source": true
         }
       },
@@ -408,29 +406,21 @@
           "city": "臺南市",
           "location_url": "https://www.facebook.com/profile.php?id=61564946135169",
           "official_url": "https://www.facebook.com/profile.php?id=61564946135169",
-          "crawl_url": "https://www.instagram.com/p/DghaCOCGL22/",
+          "crawl_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
           "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-          "show_date": "2026-12-06",
-          "showtime_count": 2,
+          "show_date": "2026-12-07",
+          "showtime_count": 1,
           "showtimes": [
             {
-              "time": "13:50",
-              "format": "庫洛魔法使 劇場版：被封印的卡片",
-              "language": null,
-              "auditorium": null,
-              "booking_url": "https://www.atmovies.com.tw/showtime/t06625/a06/20261206/",
-              "label": "13:50 庫洛魔法使 劇場版：被封印的卡片"
-            },
-            {
               "time": "17:30",
-              "format": "庫洛魔法使 劇場版：被封印的卡片",
-              "language": null,
+              "format": "數位",
+              "language": "日文",
               "auditorium": null,
-              "booking_url": "https://www.atmovies.com.tw/showtime/t06625/a06/20261206/",
-              "label": "17:30 庫洛魔法使 劇場版：被封印的卡片"
+              "booking_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
+              "label": "17:30 數位"
             }
           ],
-          "start_times": "13:50, 17:30",
+          "start_times": "17:30",
           "supplemental_web_source": true
         }
       }
@@ -454,37 +444,37 @@
           "city": "桃園市",
           "location_url": "https://www.sbcmovies.com.tw/",
           "official_url": "https://www.sbcmovies.com.tw/",
-          "crawl_url": "https://www.atmovies.com.tw/showtime/t03302/a03/20261206/",
+          "crawl_url": "https://www.atmovies.com.tw/showtime/t03302/a03/20261207/",
           "movie_title": "你與花火與約定",
-          "show_date": "2026-12-06",
+          "show_date": "2026-12-07",
           "showtime_count": 3,
           "showtimes": [
             {
-              "time": "12:40",
+              "time": "13:10",
               "format": "你與花火與約定",
               "language": null,
               "auditorium": null,
-              "booking_url": "https://www.atmovies.com.tw/showtime/t03302/a03/20261206/",
-              "label": "12:40 你與花火與約定"
+              "booking_url": "https://www.atmovies.com.tw/showtime/t03302/a03/20261207/",
+              "label": "13:10 你與花火與約定"
             },
             {
-              "time": "16:05",
+              "time": "16:55",
               "format": "你與花火與約定",
               "language": null,
               "auditorium": null,
-              "booking_url": "https://www.atmovies.com.tw/showtime/t03302/a03/20261206/",
-              "label": "16:05 你與花火與約定"
+              "booking_url": "https://www.atmovies.com.tw/showtime/t03302/a03/20261207/",
+              "label": "16:55 你與花火與約定"
             },
             {
-              "time": "19:15",
+              "time": "19:45",
               "format": "你與花火與約定",
               "language": null,
               "auditorium": null,
-              "booking_url": "https://www.atmovies.com.tw/showtime/t03302/a03/20261206/",
-              "label": "19:15 你與花火與約定"
+              "booking_url": "https://www.atmovies.com.tw/showtime/t03302/a03/20261207/",
+              "label": "19:45 你與花火與約定"
             }
           ],
-          "start_times": "12:40, 16:05, 19:15",
+          "start_times": "13:10, 16:55, 19:45",
           "supplemental_web_source": true
         }
       },
@@ -508,27 +498,27 @@
           "official_url": "https://www.miranewcinemas.com/",
           "crawl_url": "https://www.miranewcinemas.com/Booking/Timetable",
           "movie_title": "你與花火與約定",
-          "show_date": "2026-12-06",
+          "show_date": "2026-12-07",
           "showtime_count": 2,
           "showtimes": [
             {
-              "time": "14:00",
+              "time": "11:50",
               "format": "你與花火與約定",
               "language": null,
               "auditorium": null,
-              "booking_url": "https://www.atmovies.com.tw/showtime/t03301/a03/20261206/",
-              "label": "14:00 你與花火與約定"
+              "booking_url": "https://www.atmovies.com.tw/showtime/t03301/a03/20261207/",
+              "label": "11:50 你與花火與約定"
             },
             {
-              "time": "21:35",
+              "time": "21:45",
               "format": "你與花火與約定",
               "language": null,
               "auditorium": null,
-              "booking_url": "https://www.atmovies.com.tw/showtime/t03301/a03/20261206/",
-              "label": "21:35 你與花火與約定"
+              "booking_url": "https://www.atmovies.com.tw/showtime/t03301/a03/20261207/",
+              "label": "21:45 你與花火與約定"
             }
           ],
-          "start_times": "14:00, 21:35",
+          "start_times": "11:50, 21:45",
           "supplemental_web_source": true
         }
       },
@@ -550,29 +540,21 @@
           "city": "臺南市",
           "location_url": "https://www.facebook.com/profile.php?id=61564946135169",
           "official_url": "https://www.facebook.com/profile.php?id=61564946135169",
-          "crawl_url": "https://www.instagram.com/p/DghaCOCGL22/",
+          "crawl_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
           "movie_title": "你與花火與約定",
-          "show_date": "2026-12-06",
-          "showtime_count": 2,
+          "show_date": "2026-12-07",
+          "showtime_count": 1,
           "showtimes": [
             {
-              "time": "12:05",
-              "format": "你與花火與約定",
-              "language": null,
-              "auditorium": null,
-              "booking_url": "https://www.atmovies.com.tw/showtime/t06625/a06/20261206/",
-              "label": "12:05 你與花火與約定"
-            },
-            {
               "time": "19:55",
-              "format": "你與花火與約定",
+              "format": null,
               "language": null,
               "auditorium": null,
-              "booking_url": "https://www.atmovies.com.tw/showtime/t06625/a06/20261206/",
-              "label": "19:55 你與花火與約定"
+              "booking_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
+              "label": "19:55"
             }
           ],
-          "start_times": "12:05, 19:55",
+          "start_times": "19:55",
           "supplemental_web_source": true
         }
       }
@@ -618,7 +600,7 @@
           }
         }
       ],
-      "2026-12-06": [
+      "2026-12-07": [
         {
           "type": "Feature",
           "geometry": {
@@ -639,7 +621,7 @@
             "official_url": "https://www.u-movie.com.tw/",
             "crawl_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
             "movie_title": "名偵探柯南 第30號殺人事件",
-            "show_date": "2026-12-06",
+            "show_date": "2026-12-07",
             "showtime_count": 3,
             "showtimes": [
               {
@@ -651,12 +633,12 @@
                 "label": "12:15"
               },
               {
-                "time": "16:05",
+                "time": "16:15",
                 "format": null,
                 "language": null,
                 "auditorium": "5廳",
                 "booking_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-                "label": "16:05"
+                "label": "16:15"
               },
               {
                 "time": "18:00",
@@ -667,7 +649,7 @@
                 "label": "18:00"
               }
             ],
-            "start_times": "12:15, 16:05, 18:00",
+            "start_times": "12:15, 16:15, 18:00",
             "supplemental_web_source": true
           }
         },
@@ -689,28 +671,28 @@
             "city": "臺南市",
             "location_url": "https://www.facebook.com/profile.php?id=61564946135169",
             "official_url": "https://www.facebook.com/profile.php?id=61564946135169",
-            "crawl_url": "https://www.instagram.com/p/DghaCOCGL22/",
+            "crawl_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
             "movie_title": "名偵探柯南 第30號殺人事件",
-            "show_date": "2026-12-06",
+            "show_date": "2026-12-07",
             "showtime_count": 1,
             "showtimes": [
               {
-                "time": "10:20",
-                "format": "名偵探柯南 第30號殺人事件",
-                "language": null,
+                "time": "12:25",
+                "format": "數位",
+                "language": "日文",
                 "auditorium": null,
-                "booking_url": "https://www.atmovies.com.tw/showtime/t06625/a06/20261206/",
-                "label": "10:20 名偵探柯南 第30號殺人事件"
+                "booking_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
+                "label": "12:25 數位"
               }
             ],
-            "start_times": "10:20",
+            "start_times": "12:25",
             "supplemental_web_source": true
           }
         }
       ]
     },
     "劇場版 來自深淵：覺醒的神秘": {
-      "2026-12-06": [
+      "2026-12-07": [
         {
           "type": "Feature",
           "geometry": {
@@ -731,7 +713,7 @@
             "official_url": "https://www.u-movie.com.tw/",
             "crawl_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
             "movie_title": "劇場版 來自深淵：覺醒的神秘",
-            "show_date": "2026-12-06",
+            "show_date": "2026-12-07",
             "showtime_count": 2,
             "showtimes": [
               {
@@ -773,28 +755,28 @@
             "city": "臺南市",
             "location_url": "https://www.facebook.com/profile.php?id=61564946135169",
             "official_url": "https://www.facebook.com/profile.php?id=61564946135169",
-            "crawl_url": "https://www.instagram.com/p/DghaCOCGL22/",
+            "crawl_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
             "movie_title": "劇場版 來自深淵：覺醒的神秘",
-            "show_date": "2026-12-06",
+            "show_date": "2026-12-07",
             "showtime_count": 1,
             "showtimes": [
               {
-                "time": "18:25",
+                "time": "16:25",
                 "format": "數位",
                 "language": "日文",
                 "auditorium": null,
-                "booking_url": "https://www.instagram.com/p/DghaCOCGL22/",
-                "label": "18:25 數位"
+                "booking_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
+                "label": "16:25 數位"
               }
             ],
-            "start_times": "18:25",
+            "start_times": "16:25",
             "supplemental_web_source": true
           }
         }
       ]
     },
     "庫洛魔法使 劇場版：被封印的卡片": {
-      "2026-12-06": [
+      "2026-12-07": [
         {
           "type": "Feature",
           "geometry": {
@@ -813,9 +795,9 @@
             "city": "彰化縣",
             "location_url": "https://www.facebook.com/YuanlinCinema",
             "official_url": "https://www.facebook.com/YuanlinCinema",
-            "crawl_url": "https://www.facebook.com/YuanlinCinema/posts/pfbid021yuZGrzGfmfc7s1VF4nRpnW9ctqfqJDCsoVyMkp3fD7Xg9pVAmfkQPEyk72SY89Tl",
+            "crawl_url": "https://www.facebook.com/YuanlinCinema/posts/pfbid035qMGTXv6XDEbsm4LR6QCeHh3koVpsqPWcFBjtnSYNJvVDQ6DW87VpRLMuPPqYcDpl",
             "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-            "show_date": "2026-12-06",
+            "show_date": "2026-12-07",
             "showtime_count": 2,
             "showtimes": [
               {
@@ -823,7 +805,7 @@
                 "format": null,
                 "language": "中文",
                 "auditorium": "B廳",
-                "booking_url": "https://www.facebook.com/YuanlinCinema/posts/pfbid021yuZGrzGfmfc7s1VF4nRpnW9ctqfqJDCsoVyMkp3fD7Xg9pVAmfkQPEyk72SY89Tl",
+                "booking_url": "https://www.facebook.com/YuanlinCinema/posts/pfbid035qMGTXv6XDEbsm4LR6QCeHh3koVpsqPWcFBjtnSYNJvVDQ6DW87VpRLMuPPqYcDpl",
                 "label": "10:30"
               },
               {
@@ -831,7 +813,7 @@
                 "format": null,
                 "language": "日文",
                 "auditorium": "B廳",
-                "booking_url": "https://www.facebook.com/YuanlinCinema/posts/pfbid021yuZGrzGfmfc7s1VF4nRpnW9ctqfqJDCsoVyMkp3fD7Xg9pVAmfkQPEyk72SY89Tl",
+                "booking_url": "https://www.facebook.com/YuanlinCinema/posts/pfbid035qMGTXv6XDEbsm4LR6QCeHh3koVpsqPWcFBjtnSYNJvVDQ6DW87VpRLMuPPqYcDpl",
                 "label": "16:50"
               }
             ],
@@ -839,176 +821,6 @@
             "supplemental_web_source": true
           }
         },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              120.44181,
-              23.47799
-            ]
-          },
-          "properties": {
-            "location_id": 102,
-            "chain_name": "嘉年華戲院",
-            "location_name": "嘉年華戲院",
-            "map_name": "嘉年華戲院 嘉年華戲院",
-            "address": "嘉義市東區中山路617號",
-            "city": "嘉義市",
-            "location_url": "https://www.3d-movies.tw/",
-            "official_url": "https://www.3d-movies.tw/",
-            "crawl_url": "https://www.atmovies.com.tw/showtime/t05502/a05/20261206/",
-            "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-            "show_date": "2026-12-06",
-            "showtime_count": 2,
-            "showtimes": [
-              {
-                "time": "14:20",
-                "format": "庫洛魔法使 劇場版：被封印的卡片",
-                "language": null,
-                "auditorium": null,
-                "booking_url": "https://www.atmovies.com.tw/showtime/t05502/a05/20261206/",
-                "label": "14:20 庫洛魔法使 劇場版：被封印的卡片"
-              },
-              {
-                "time": "19:50",
-                "format": "庫洛魔法使 劇場版：被封印的卡片",
-                "language": null,
-                "auditorium": null,
-                "booking_url": "https://www.atmovies.com.tw/showtime/t05502/a05/20261206/",
-                "label": "19:50 庫洛魔法使 劇場版：被封印的卡片"
-              }
-            ],
-            "start_times": "14:20, 19:50",
-            "supplemental_web_source": true
-          }
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              121.287749028433,
-              25.053000983341
-            ]
-          },
-          "properties": {
-            "location_id": 69,
-            "chain_name": "美麗新影城",
-            "location_name": "桃園台茂美麗新影城",
-            "map_name": "美麗新影城 桃園台茂美麗新影城",
-            "address": "桃園市蘆竹區南崁路一段112號7樓",
-            "city": "桃園市",
-            "location_url": "https://www.miranewcinemas.com/Booking/Timetable",
-            "official_url": "https://www.miranewcinemas.com/",
-            "crawl_url": "https://www.miranewcinemas.com/Booking/Timetable",
-            "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-            "show_date": "2026-12-06",
-            "showtime_count": 1,
-            "showtimes": [
-              {
-                "time": "10:10",
-                "format": "庫洛魔法使 劇場版：被封印的卡片",
-                "language": null,
-                "auditorium": null,
-                "booking_url": "https://www.atmovies.com.tw/showtime/t03301/a03/20261206/",
-                "label": "10:10 庫洛魔法使 劇場版：被封印的卡片"
-              }
-            ],
-            "start_times": "10:10",
-            "supplemental_web_source": true
-          }
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              120.3253452,
-              22.6319673
-            ]
-          },
-          "properties": {
-            "location_id": 72,
-            "chain_name": "高雄環球影城",
-            "location_name": "高雄環球影城",
-            "map_name": "高雄環球影城 高雄環球影城",
-            "address": "高雄市苓雅區大順三路108號",
-            "city": "高雄市",
-            "location_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-            "official_url": "https://www.u-movie.com.tw/",
-            "crawl_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-            "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-            "show_date": "2026-12-06",
-            "showtime_count": 2,
-            "showtimes": [
-              {
-                "time": "13:00",
-                "format": null,
-                "language": "日語",
-                "auditorium": "6廳",
-                "booking_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-                "label": "13:00"
-              },
-              {
-                "time": "16:30",
-                "format": null,
-                "language": "國語",
-                "auditorium": "12廳",
-                "booking_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-                "label": "16:30"
-              }
-            ],
-            "start_times": "13:00, 16:30",
-            "supplemental_web_source": true
-          }
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              120.25125,
-              23.18362
-            ]
-          },
-          "properties": {
-            "location_id": 104,
-            "chain_name": "麻豆戲院",
-            "location_name": "麻豆戲院",
-            "map_name": "麻豆戲院 麻豆戲院",
-            "address": "台南市麻豆區興中路106號3樓",
-            "city": "臺南市",
-            "location_url": "https://www.facebook.com/profile.php?id=61564946135169",
-            "official_url": "https://www.facebook.com/profile.php?id=61564946135169",
-            "crawl_url": "https://www.instagram.com/p/DghaCOCGL22/",
-            "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
-            "show_date": "2026-12-06",
-            "showtime_count": 2,
-            "showtimes": [
-              {
-                "time": "13:50",
-                "format": "庫洛魔法使 劇場版：被封印的卡片",
-                "language": null,
-                "auditorium": null,
-                "booking_url": "https://www.atmovies.com.tw/showtime/t06625/a06/20261206/",
-                "label": "13:50 庫洛魔法使 劇場版：被封印的卡片"
-              },
-              {
-                "time": "17:30",
-                "format": "庫洛魔法使 劇場版：被封印的卡片",
-                "language": null,
-                "auditorium": null,
-                "booking_url": "https://www.atmovies.com.tw/showtime/t06625/a06/20261206/",
-                "label": "17:30 庫洛魔法使 劇場版：被封印的卡片"
-              }
-            ],
-            "start_times": "13:50, 17:30",
-            "supplemental_web_source": true
-          }
-        }
-      ],
-      "2026-12-07": [
         {
           "type": "Feature",
           "geometry": {
@@ -1071,7 +883,7 @@
             "city": "桃園市",
             "location_url": "https://www.miranewcinemas.com/Booking/Timetable",
             "official_url": "https://www.miranewcinemas.com/",
-            "crawl_url": "https://www.atmovies.com.tw/showtime/t03301/a03/20261207/",
+            "crawl_url": "https://www.miranewcinemas.com/Booking/Timetable",
             "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
             "show_date": "2026-12-07",
             "showtime_count": 1,
@@ -1086,6 +898,86 @@
               }
             ],
             "start_times": "10:15",
+            "supplemental_web_source": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              120.3253452,
+              22.6319673
+            ]
+          },
+          "properties": {
+            "location_id": 72,
+            "chain_name": "高雄環球影城",
+            "location_name": "高雄環球影城",
+            "map_name": "高雄環球影城 高雄環球影城",
+            "address": "高雄市苓雅區大順三路108號",
+            "city": "高雄市",
+            "location_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
+            "official_url": "https://www.u-movie.com.tw/",
+            "crawl_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
+            "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
+            "show_date": "2026-12-07",
+            "showtime_count": 2,
+            "showtimes": [
+              {
+                "time": "12:40",
+                "format": null,
+                "language": "日語",
+                "auditorium": "6廳",
+                "booking_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
+                "label": "12:40"
+              },
+              {
+                "time": "16:35",
+                "format": null,
+                "language": "國語",
+                "auditorium": "13廳",
+                "booking_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
+                "label": "16:35"
+              }
+            ],
+            "start_times": "12:40, 16:35",
+            "supplemental_web_source": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              120.25125,
+              23.18362
+            ]
+          },
+          "properties": {
+            "location_id": 104,
+            "chain_name": "麻豆戲院",
+            "location_name": "麻豆戲院",
+            "map_name": "麻豆戲院 麻豆戲院",
+            "address": "台南市麻豆區興中路106號3樓",
+            "city": "臺南市",
+            "location_url": "https://www.facebook.com/profile.php?id=61564946135169",
+            "official_url": "https://www.facebook.com/profile.php?id=61564946135169",
+            "crawl_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
+            "movie_title": "庫洛魔法使 劇場版：被封印的卡片",
+            "show_date": "2026-12-07",
+            "showtime_count": 1,
+            "showtimes": [
+              {
+                "time": "17:30",
+                "format": "數位",
+                "language": "日文",
+                "auditorium": null,
+                "booking_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
+                "label": "17:30 數位"
+              }
+            ],
+            "start_times": "17:30",
             "supplemental_web_source": true
           }
         }
@@ -1206,148 +1098,6 @@
       ]
     },
     "你與花火與約定": {
-      "2026-12-06": [
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              121.22844,
-              25.0014
-            ]
-          },
-          "properties": {
-            "location_id": 98,
-            "chain_name": "星橋國際影城",
-            "location_name": "星橋國際影城",
-            "map_name": "星橋國際影城 星橋國際影城",
-            "address": "桃園市中壢區中園路二段501號5樓",
-            "city": "桃園市",
-            "location_url": "https://www.sbcmovies.com.tw/",
-            "official_url": "https://www.sbcmovies.com.tw/",
-            "crawl_url": "https://www.atmovies.com.tw/showtime/t03302/a03/20261206/",
-            "movie_title": "你與花火與約定",
-            "show_date": "2026-12-06",
-            "showtime_count": 3,
-            "showtimes": [
-              {
-                "time": "12:40",
-                "format": "你與花火與約定",
-                "language": null,
-                "auditorium": null,
-                "booking_url": "https://www.atmovies.com.tw/showtime/t03302/a03/20261206/",
-                "label": "12:40 你與花火與約定"
-              },
-              {
-                "time": "16:05",
-                "format": "你與花火與約定",
-                "language": null,
-                "auditorium": null,
-                "booking_url": "https://www.atmovies.com.tw/showtime/t03302/a03/20261206/",
-                "label": "16:05 你與花火與約定"
-              },
-              {
-                "time": "19:15",
-                "format": "你與花火與約定",
-                "language": null,
-                "auditorium": null,
-                "booking_url": "https://www.atmovies.com.tw/showtime/t03302/a03/20261206/",
-                "label": "19:15 你與花火與約定"
-              }
-            ],
-            "start_times": "12:40, 16:05, 19:15",
-            "supplemental_web_source": true
-          }
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              121.287749028433,
-              25.053000983341
-            ]
-          },
-          "properties": {
-            "location_id": 69,
-            "chain_name": "美麗新影城",
-            "location_name": "桃園台茂美麗新影城",
-            "map_name": "美麗新影城 桃園台茂美麗新影城",
-            "address": "桃園市蘆竹區南崁路一段112號7樓",
-            "city": "桃園市",
-            "location_url": "https://www.miranewcinemas.com/Booking/Timetable",
-            "official_url": "https://www.miranewcinemas.com/",
-            "crawl_url": "https://www.miranewcinemas.com/Booking/Timetable",
-            "movie_title": "你與花火與約定",
-            "show_date": "2026-12-06",
-            "showtime_count": 2,
-            "showtimes": [
-              {
-                "time": "14:00",
-                "format": "你與花火與約定",
-                "language": null,
-                "auditorium": null,
-                "booking_url": "https://www.atmovies.com.tw/showtime/t03301/a03/20261206/",
-                "label": "14:00 你與花火與約定"
-              },
-              {
-                "time": "21:35",
-                "format": "你與花火與約定",
-                "language": null,
-                "auditorium": null,
-                "booking_url": "https://www.atmovies.com.tw/showtime/t03301/a03/20261206/",
-                "label": "21:35 你與花火與約定"
-              }
-            ],
-            "start_times": "14:00, 21:35",
-            "supplemental_web_source": true
-          }
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              120.25125,
-              23.18362
-            ]
-          },
-          "properties": {
-            "location_id": 104,
-            "chain_name": "麻豆戲院",
-            "location_name": "麻豆戲院",
-            "map_name": "麻豆戲院 麻豆戲院",
-            "address": "台南市麻豆區興中路106號3樓",
-            "city": "臺南市",
-            "location_url": "https://www.facebook.com/profile.php?id=61564946135169",
-            "official_url": "https://www.facebook.com/profile.php?id=61564946135169",
-            "crawl_url": "https://www.instagram.com/p/DghaCOCGL22/",
-            "movie_title": "你與花火與約定",
-            "show_date": "2026-12-06",
-            "showtime_count": 2,
-            "showtimes": [
-              {
-                "time": "12:05",
-                "format": "你與花火與約定",
-                "language": null,
-                "auditorium": null,
-                "booking_url": "https://www.atmovies.com.tw/showtime/t06625/a06/20261206/",
-                "label": "12:05 你與花火與約定"
-              },
-              {
-                "time": "19:55",
-                "format": "你與花火與約定",
-                "language": null,
-                "auditorium": null,
-                "booking_url": "https://www.atmovies.com.tw/showtime/t06625/a06/20261206/",
-                "label": "19:55 你與花火與約定"
-              }
-            ],
-            "start_times": "12:05, 19:55",
-            "supplemental_web_source": true
-          }
-        }
-      ],
       "2026-12-07": [
         {
           "type": "Feature",
@@ -1419,7 +1169,7 @@
             "city": "桃園市",
             "location_url": "https://www.miranewcinemas.com/Booking/Timetable",
             "official_url": "https://www.miranewcinemas.com/",
-            "crawl_url": "https://www.atmovies.com.tw/showtime/t03301/a03/20261207/",
+            "crawl_url": "https://www.miranewcinemas.com/Booking/Timetable",
             "movie_title": "你與花火與約定",
             "show_date": "2026-12-07",
             "showtime_count": 2,
@@ -1442,6 +1192,42 @@
               }
             ],
             "start_times": "11:50, 21:45",
+            "supplemental_web_source": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              120.25125,
+              23.18362
+            ]
+          },
+          "properties": {
+            "location_id": 104,
+            "chain_name": "麻豆戲院",
+            "location_name": "麻豆戲院",
+            "map_name": "麻豆戲院 麻豆戲院",
+            "address": "台南市麻豆區興中路106號3樓",
+            "city": "臺南市",
+            "location_url": "https://www.facebook.com/profile.php?id=61564946135169",
+            "official_url": "https://www.facebook.com/profile.php?id=61564946135169",
+            "crawl_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
+            "movie_title": "你與花火與約定",
+            "show_date": "2026-12-07",
+            "showtime_count": 1,
+            "showtimes": [
+              {
+                "time": "19:55",
+                "format": null,
+                "language": null,
+                "auditorium": null,
+                "booking_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
+                "label": "19:55"
+              }
+            ],
+            "start_times": "19:55",
             "supplemental_web_source": true
           }
         }
@@ -1744,7 +1530,6 @@
   },
   "available_dates": [
     "2026-12-08",
-    "2026-12-06",
     "2026-12-07",
     "2026-12-09",
     "2026-12-10"
@@ -1771,7 +1556,7 @@
         "official_url": "https://www.u-movie.com.tw/",
         "crawl_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
         "movie_title": "名偵探柯南 第30號殺人事件",
-        "show_date": "2026-12-06",
+        "show_date": "2026-12-07",
         "showtime_count": 3,
         "showtimes": [
           {
@@ -1783,12 +1568,12 @@
             "label": "12:15"
           },
           {
-            "time": "16:05",
+            "time": "16:15",
             "format": null,
             "language": null,
             "auditorium": "5廳",
             "booking_url": "https://www.u-movie.com.tw/cinema/page.php?page_type=now&ver=tw&portal=cinema",
-            "label": "16:05"
+            "label": "16:15"
           },
           {
             "time": "18:00",
@@ -1799,7 +1584,7 @@
             "label": "18:00"
           }
         ],
-        "start_times": "12:15, 16:05, 18:00",
+        "start_times": "12:15, 16:15, 18:00",
         "supplemental_web_source": true
       }
     },
@@ -1821,26 +1606,26 @@
         "city": "臺南市",
         "location_url": "https://www.facebook.com/profile.php?id=61564946135169",
         "official_url": "https://www.facebook.com/profile.php?id=61564946135169",
-        "crawl_url": "https://www.instagram.com/p/DghaCOCGL22/",
+        "crawl_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
         "movie_title": "名偵探柯南 第30號殺人事件",
-        "show_date": "2026-12-06",
+        "show_date": "2026-12-07",
         "showtime_count": 1,
         "showtimes": [
           {
-            "time": "10:20",
-            "format": "名偵探柯南 第30號殺人事件",
-            "language": null,
+            "time": "12:25",
+            "format": "數位",
+            "language": "日文",
             "auditorium": null,
-            "booking_url": "https://www.atmovies.com.tw/showtime/t06625/a06/20261206/",
-            "label": "10:20 名偵探柯南 第30號殺人事件"
+            "booking_url": "https://www.instagram.com/p/Dgmpbr1mHTH/",
+            "label": "12:25 數位"
           }
         ],
-        "start_times": "10:20",
+        "start_times": "12:25",
         "supplemental_web_source": true
       }
     }
   ],
-  "supplemental_updated_at": "2026-12-06T07:25:12+08:00",
+  "supplemental_updated_at": "2026-12-07T07:18:01+08:00",
   "supplemental_preserved_at": "2026-11-11T10:42:17+08:00",
-  "supplemental_finalized_at": "2026-12-06T07:25:41+08:00"
+  "supplemental_finalized_at": "2026-12-07T07:18:28+08:00"
 }
